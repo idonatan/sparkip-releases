@@ -1,7 +1,7 @@
 {
-  "versionCode": 34,
+  "versionCode": 35,
   "versionName": "0.1.0",
   "released": "2026-12-25",
-  "notes": "An About screen, and Sparkip can now install its own updates.",
+  "notes": "Two new creative languages, Code & Tech and Maker & DIY, and a privacy policy to accept once.",
   "download": "https://github.com/idonatan/sparkip-releases/releases/latest/download/Sparkip.apk"
 }
