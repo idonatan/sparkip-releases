@@ -1,6 +1,7 @@
 {
-  "versionCode": 34,
+  "versionCode": 33,
   "versionName": "0.1.0",
-  "released": "2026-12-25",
-  "notes": "About screen, with a check for new versions."
+  "released": "2026-12-22",
+  "notes": "Fixes from the phone acceptance test.",
+  "download": "https://github.com/idonatan/sparkip-releases/releases/latest/download/Sparkip.apk"
 }
