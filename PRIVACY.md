@@ -2,7 +2,7 @@
 
 # Privacy policy
 
-Last updated: 25 December 2026
+Version 1. Last updated: 25 December 2026
 
 Sparkip is an Android app made by Ido Natan. Your ideas belong to you. Sparkip has no server that receives them, no ads and no analytics.
 
@@ -31,4 +31,4 @@ Sparkip may download a small version file from GitHub to see whether an update e
 
 ## Changes and questions
 
-Changes to this policy appear on this page with a new date. For questions, [open an issue on GitHub](https://github.com/idonatan/sparkip-releases/issues), or write to the support email shown on the Google sign-in screen. GitHub issues are public, so leave out private details.
+Changes to this policy appear on this page with a new version number and date. For questions, [open an issue on GitHub](https://github.com/idonatan/sparkip-releases/issues), or write to the support email shown on the Google sign-in screen. GitHub issues are public, so leave out private details.
