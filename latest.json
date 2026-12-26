@@ -1,7 +1,8 @@
 {
-  "versionCode": 40,
+  "versionCode": 41,
   "versionName": "0.1.0",
-  "released": "2026-12-25",
-  "notes": "Sparkip now shows what's new after each update. Also: Hebrew interface, simpler Settings, Erase everything and an animated Strike.",
-  "download": "https://github.com/idonatan/sparkip-releases/releases/latest/download/Sparkip.apk"
+  "released": "2026-12-26",
+  "notes": "Recordings show sound bars while you record and play. The Sparkip name is now hand-drawn, with its symbol. Updates are checked before they install.",
+  "download": "https://github.com/idonatan/sparkip-releases/releases/latest/download/Sparkip.apk",
+  "sha256": "9700909651c2b7cf45c7a495199493b23f9ecbdc3f16a02c00d38d9035a7850c"
 }
